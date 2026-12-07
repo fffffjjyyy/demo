@@ -10,6 +10,8 @@ TagManager:
   - Enemy
   - PowerUp1
   - PowerUp2
+  - Coin
+  - GravInvert
   layers:
   - Default
   - TransparentFX
@@ -17,8 +19,8 @@ TagManager:
   - 
   - Water
   - UI
-  - 
-  - 
+  - Ground
+  - platform
   - 
   - 
   - 

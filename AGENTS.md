@@ -2,7 +2,7 @@
 - Project name: demo
 - Unity version: Unity 6000.5.10f1
 - Active game object:
-  - Name: Player
-  - Tag: GalagaPlayer
+  - Name: coin (4)
+  - Tag: Coin
   - Layer: Default
 <!-- UNITY CODE ASSIST INSTRUCTIONS END -->
